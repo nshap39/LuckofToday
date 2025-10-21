@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>지금은...</title>
+    <style>
+        p {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: rgb(255, 255, 255);
+            padding: 0;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <p id='box'>대충 내용</p>
+</body>
+</html>
+<script>
+    const body = document.getElementsByTagName("body")[0];
+    const box = document.getElementById("box");
+    let check = Math.random();
+    if(check > 0.8){
+        body.style.backgroundColor = "rgb(245,50,50)";
+        box.innerText = "틀렸습니다";
+    }else if(check > 0.7){
+        body.style.backgroundColor = "rgb(245,80,80)";
+        box.innerText = "시간 초과";
+    }else if(check > 0.6){
+        body.style.backgroundColor = "rgb(255, 210, 20)";
+        box.innerText = "80 점";
+        box.style.fontWeight = "bold";
+    }else if(chek > 0.5){
+        body.style.backgroundColor= "rgb(245,80,80)";
+        box.innerText = "출력 형식이 잘못되었습니다";
+    }else{
+        body.style.backgroundColor = "green";
+        box.innerText = "맞았습니다!!";
+        box.style.fontWeight = "bold";
+    }
+</script>
