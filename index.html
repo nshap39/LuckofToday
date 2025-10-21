@@ -31,12 +31,17 @@
         body.style.backgroundColor = "rgb(245,80,80)";
         box.innerText = "시간 초과";
     }else if(check > 0.6){
-        body.style.backgroundColor = "rgb(255, 210, 20)";
-        box.innerText = "80 점";
+        body.style.backgroundColor = "rgb(230, 190, 10)";
+        let score = Math.floor(Math.random()*100);
+        box.innerText = `${score} 점`;
         box.style.fontWeight = "bold";
-    }else if(chek > 0.5){
-        body.style.backgroundColor= "rgb(245,80,80)";
+    }else if(check > 0.5){
+        body.style.backgroundColor = "rgb(245,80,80)";
         box.innerText = "출력 형식이 잘못되었습니다";
+    }else if(check > 0.4){
+        body.style.backgroundColor = "rgb(100, 70, 255)";
+        box.innerText = "런타임 에러 (daechoong reason)";
+        box.style.textDecoration = "underline";
     }else{
         body.style.backgroundColor = "green";
         box.innerText = "맞았습니다!!";
